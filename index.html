@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bakery Landing Page</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <style>
+
+    body {
+      background-color: #fdf6f2;
+      font-family: 'Inter', sans-serif;
+      color: #5c4b43;
+    }
+
+    h1, h2, h3, .navbar-brand {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    section {
+      padding: 80px 0;
+    }
+
+    /* NAVBAR */
+    #navbar {
+      background-color: transparent;
+      transition: 0.3s;
+    }
+
+    #navbar.scrolled {
+      background-color: #c89f94;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(
+        135deg,
+        #ddb6ab,
+        #c7a58b,
+        #f3e4d7
+      );
+
+      color: white;
+      text-align: center;
+      padding: 120px 0;
+
+      border-bottom-left-radius: 60px;
+      border-bottom-right-radius: 60px;
+
+      margin-top: 70px;
+    }
+
+    /* BUTTON */
+    .btn-main {
+      background-color: #c89f94;
+      color: white;
+
+      border-radius: 25px;
+      padding: 10px 25px;
+
+      border: none;
+    }
+
+    .btn-main:hover {
+      background-color: #b58376;
+      transform: scale(1.05);
+      transition: 0.3s;
+      color: white;
+    }
+
+    /* CARD */
+    .card {
+      border-radius: 25px;
+      border: none;
+
+      transition: 0.3s;
+
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    /* FOOTER */
+    footer {
+      background: #c89f94;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    p {
+      color: #6d5c54;
+    }
+
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar" class="navbar navbar-expand-lg navbar-dark fixed-top">
+
+  <div class="container">
+
+    <a class="navbar-brand" href="#">
+      Sweet Crumbs ✦
+    </a>
+
+    <div>
+      <a href="#home" class="btn btn-light btn-sm">Home</a>
+
+      <a href="#features"
+         class="btn btn-outline-light btn-sm">
+         Menu
+      </a>
+
+      <a href="#about"
+         class="btn btn-light btn-sm">
+         About
+      </a>
+
+      <a href="#pricing"
+         class="btn btn-outline-light btn-sm">
+         Pricing
+      </a>
+
+      <a href="#contact"
+         class="btn btn-light btn-sm">
+         Contact
+      </a>
+    </div>
+
+  </div>
+
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+
+  <h1 data-aos="fade-down">
+    Freshly Baked, Thoughtfully Crafted 🍞
+  </h1>
+
+  <p data-aos="fade-up">
+    Simple recipes, quality ingredients,
+    and a touch of warmth in every bite.
+  </p>
+
+  <!-- BUTTON -->
+  <a href="profile.html"
+     class="btn btn-main mt-3">
+
+     Visit Store
+
+  </a>
+
+  <br>
+
+  <a href="gallery.html"
+     class="btn btn-outline-light mt-2">
+
+     View Gallery
+
+  </a>
+
+</section>
+
+<!-- MENU -->
+<section id="features">
+
+  <div class="container text-center">
+
+    <h2 data-aos="fade-up">
+      Our Selection ✧
+    </h2>
+
+    <div class="row mt-4">
+
+      <div class="col-md-4"
+           data-aos="fade-right">
+
+        <div class="card p-4">
+
+          <h5>🍞 Artisan Bread</h5>
+
+          <p>
+            Handcrafted daily with carefully
+            selected ingredients.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="col-md-4"
+           data-aos="fade-up">
+
+        <div class="card p-4">
+
+          <h5>🥐 Pastries</h5>
+
+          <p>
+            Light, delicate, and baked
+            to perfection.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="col-md-4"
+           data-aos="fade-left">
+
+        <div class="card p-4">
+
+          <h5>🎂 Cakes</h5>
+
+          <p>
+            Balanced flavors with
+            a refined presentation.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about"
+         style="background:#fffaf7;">
+
+  <div class="container text-center">
+
+    <h2 data-aos="fade-up">
+      Our Story 📜
+    </h2>
+
+    <p data-aos="fade-up">
+
+      Sweet Crumbs is a bakery concept focused
+      on quality, simplicity, and consistency.
+
+      Every product is made with attention
+      to detail and a passion for baking.
+
+    </p>
+
+  </div>
+
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+
+  <div class="container text-center">
+
+    <h2 data-aos="fade-up">
+      Pricing 💲
+    </h2>
+
+    <div class="row mt-4">
+
+      <div class="col-md-4">
+
+        <div class="card p-4">
+
+          <h4>🍞 Bread</h4>
+          <p>$3 - $5</p>
+
+        </div>
+
+      </div>
+
+      <div class="col-md-4">
+
+        <div class="card p-4">
+
+          <h4>🥐 Pastries</h4>
+          <p>$6 - $10</p>
+
+        </div>
+
+      </div>
+
+      <div class="col-md-4">
+
+        <div class="card p-4">
+
+          <h4>🎂 Cakes</h4>
+          <p>$12+</p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact"
+         style="background:#fffaf7;">
+
+  <div class="container text-center">
+
+    <h2 data-aos="fade-up">
+      Get in Touch 📩
+    </h2>
+
+    <p>
+      Reach us for orders or inquiries.
+    </p>
+
+    <p>
+      <strong>Instagram:</strong>
+
+      <a href="https://instagram.com/vinariika__">
+        @vinariika__
+      </a>
+    </p>
+
+    <p>
+      <strong>Phone:</strong>
+      081238747510
+    </p>
+
+    <p>
+      <strong>Email:</strong>
+      djamidavina@gmail.com
+    </p>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+  <p>
+    © 2026 Sweet Crumbs ✧
+  </p>
+
+</footer>
+
+<!-- JS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+
+  AOS.init({
+    duration: 1000
+  });
+
+  window.addEventListener("scroll", function() {
+
+    let navbar = document.getElementById("navbar");
+
+    if (window.scrollY > 50) {
+      navbar.classList.add("scrolled");
+    }
+
+    else {
+      navbar.classList.remove("scrolled");
+    }
+
+  });
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Store Profile</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #fff8f5;
+      font-family: 'Inter', sans-serif;
+      color: #5c4b43;
+    }
+
+    h1, h2, h3, h4, h5 {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .banner {
+      height: 220px;
+      background: linear-gradient(to right, #e8b4b8, #d8c3a5);
+      border-bottom-left-radius: 40px;
+      border-bottom-right-radius: 40px;
+    }
+
+    .profile-img {
+      width: 140px;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 6px solid white;
+      margin-top: -70px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .store-name {
+      margin-top: 15px;
+      font-weight: 600;
+    }
+
+    .subtitle {
+      color: #8b6f61;
+    }
+
+    .card {
+      border-radius: 25px;
+      border: none;
+      margin-top: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .btn-custom {
+      background-color: #c89f94;
+      color: white;
+      border-radius: 25px;
+      padding: 10px 25px;
+      border: none;
+      transition: 0.3s;
+    }
+
+    .btn-custom:hover {
+      background-color: #b58376;
+      transform: scale(1.05);
+    }
+
+    p {
+      color: #6d5c54;
+    }
+  </style>
+</head>
+<body>
+
+<!-- BANNER -->
+<div class="banner"></div>
+
+<!-- PROFILE -->
+<div class="container text-center">
+
+  <!-- FOTO -->
+  <img src="images/toko.jpg.jpg" class="profile-img" data-aos="zoom-in">
+
+  <h2 class="store-name" data-aos="fade-up">Sweet Crumbs 🍰</h2>
+  <p class="subtitle" data-aos="fade-up">Bakery • Fresh Daily</p>
+
+  <!-- ABOUT -->
+  <div class="card p-4" data-aos="fade-up">
+    <p>
+      Sweet Crumbs is a bakery focused on handcrafted bread, pastries,
+      and cakes made fresh every day with carefully selected ingredients.
+    </p>
+
+    <p><strong>📍 Location:</strong> Surabaya</p>
+    <p><strong>⏰ Open:</strong> 08.00 - 20.00</p>
+  </div>
+
+  <!-- MENU -->
+  <div class="row mt-4">
+
+    <div class="col-md-4" data-aos="fade-right">
+      <div class="card p-3">
+        <h5>🍞 Bread</h5>
+        <p>Soft textures with rich flavor.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4" data-aos="fade-up">
+      <div class="card p-3">
+        <h5>🥐 Pastries</h5>
+        <p>Delicate layers baked to perfection.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4" data-aos="fade-left">
+      <div class="card p-3">
+        <h5>🎂 Cakes</h5>
+        <p>Crafted for everyday moments and celebrations.</p>
+      </div>
+    </div>
+
+  </div>
+
+ <!-- OWNER -->
+<div class="card p-4 mt-4" data-aos="fade-up">
+
+  <h4>Owner Information 👩🏻‍🍳</h4>
+
+  <!-- FOTO OWNER -->
+  <img src="images/owner.jpeg"
+       style="
+       width:100px;
+       height:100px;
+       object-fit:cover;
+       border-radius:50%;
+       margin-top:15px;
+       margin-bottom:15px;
+       border:4px solid #f3d6cf;">
+
+  <h5>Davina Canrika ✨</h5>
+
+  <p>
+    Passionate about creating warm bakery experiences through
+    handcrafted pastries and thoughtful presentation.
+  </p>
+
+  <p><strong>Role:</strong> Founder & Creative Baker</p>
+
+</div>
+
+<!-- BUTTON -->
+<div class="mt-4 mb-5">
+
+  <!-- BACK -->
+  <a href="index.html"
+     class="btn btn-custom">
+
+     Back to Home
+
+  </a>
+
+  <!-- NEXT -->
+  <a href="gallery.html"
+     class="btn btn-custom ms-2">
+
+     My Gallery!
+
+  </a>
+
+</div>
+
+<!-- AOS SCRIPT -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+  AOS.init({
+    duration: 1000
+  });
+</script>
+
+</body>
+</html>

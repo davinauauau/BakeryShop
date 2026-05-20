@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gallery</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <style>
+
+    body {
+      background-color: #fdf6f2;
+      font-family: 'Inter', sans-serif;
+      color: #5c4b43;
+    }
+
+    h1, h2 {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .hero {
+      background: linear-gradient(
+        135deg,
+        #ddb6ab,
+        #c7a58b,
+        #f3e4d7
+      );
+
+      padding: 100px 0;
+      text-align: center;
+      color: white;
+
+      border-bottom-left-radius: 50px;
+      border-bottom-right-radius: 50px;
+    }
+
+    .gallery-img {
+      width: 100%;
+      height: 280px;
+
+      object-fit: cover;
+
+      border-radius: 25px;
+
+      transition: 0.4s;
+
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    }
+
+    .gallery-img:hover {
+      transform: scale(1.03);
+    }
+
+    .btn-custom {
+      background-color: #c89f94;
+      color: white;
+
+      border-radius: 25px;
+      padding: 10px 25px;
+
+      border: none;
+
+      transition: 0.3s;
+    }
+
+    .btn-custom:hover {
+      background-color: #b58376;
+      transform: scale(1.05);
+      color: white;
+    }
+
+    p {
+      color: #6d5c54;
+    }
+
+  </style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+
+  <h1 data-aos="fade-down">
+    Bakery Gallery 📸
+  </h1>
+
+  <p data-aos="fade-up">
+    A collection of warm moments,
+    handcrafted pastries, and fresh creations.
+  </p>
+
+</section>
+
+<!-- GALLERY -->
+<div class="container py-5">
+
+  <div class="row g-4">
+
+    <!-- FOTO 1 -->
+    <div class="col-md-4"
+         data-aos="fade-up">
+
+      <img src="images/gallery1.jpg"
+           class="gallery-img">
+
+    </div>
+
+    <!-- FOTO 2 -->
+    <div class="col-md-4"
+         data-aos="fade-up">
+
+      <img src="images/gallery2.jpg"
+           class="gallery-img">
+
+    </div>
+
+    <!-- FOTO 3 -->
+    <div class="col-md-4"
+         data-aos="fade-up">
+
+      <img src="images/gallery3.jpg"
+           class="gallery-img">
+
+    </div>
+
+    <!-- FOTO 4 -->
+    <div class="col-md-4"
+         data-aos="fade-up">
+
+      <img src="images/gallery4.jpg"
+           class="gallery-img">
+
+    </div>
+
+    <!-- FOTO 5 -->
+    <div class="col-md-4"
+         data-aos="fade-up">
+
+      <img src="images/gallery5.jpg"
+           class="gallery-img">
+
+    </div>
+
+    <!-- FOTO 6 -->
+    <div class="col-md-4"
+         data-aos="fade-up">
+
+      <img src="images/gallery6.jpg"
+           class="gallery-img">
+
+    </div>
+
+  </div>
+
+  <!-- BUTTON -->
+  <div class="text-center mt-5">
+
+    <a href="index.html"
+       class="btn btn-custom">
+
+       Back to Home
+
+    </a>
+
+  </div>
+
+</div>
+
+<!-- AOS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+
+  AOS.init({
+    duration: 1000
+  });
+
+</script>
+
+</body>
+</html>
